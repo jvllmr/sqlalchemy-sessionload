@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1794204083159,
+  "lastUpdate": 1797775449939,
   "repoUrl": "https://github.com/jvllmr/sqlalchemy-sessionload",
   "entries": {
     "Benchmark": [
@@ -11252,6 +11252,72 @@ window.BENCHMARK_DATA = {
             "unit": "iter/sec",
             "range": "stddev: 0.004687995684533378",
             "extra": "mean: 22.00418193749905 msec\nrounds: 48"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "29139614+renovate[bot]@users.noreply.github.com",
+            "name": "renovate[bot]",
+            "username": "renovate[bot]"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "167e38a50e0b41ed9209775b70ac46600d097fcb",
+          "message": "chore(deps): update all non-major dependencies (#86)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+          "timestamp": "2026-12-20T14:03:21Z",
+          "tree_id": "cc7d769791038f51b260ecb874ccb22be8371928",
+          "url": "https://github.com/jvllmr/sqlalchemy-sessionload/commit/167e38a50e0b41ed9209775b70ac46600d097fcb"
+        },
+        "date": 1797775449113,
+        "tool": "pytest",
+        "benches": [
+          {
+            "name": "tests/test_options.py::test_basic_load",
+            "value": 856.6438574525991,
+            "unit": "iter/sec",
+            "range": "stddev: 0.000039196614930802813",
+            "extra": "mean: 1.1673462563237176 msec\nrounds: 593"
+          },
+          {
+            "name": "tests/test_options.py::test_basic_load_with_option",
+            "value": 5884.2741571040015,
+            "unit": "iter/sec",
+            "range": "stddev: 0.000008146053101194194",
+            "extra": "mean: 169.9444949880036 usec\nrounds: 2095"
+          },
+          {
+            "name": "tests/test_options.py::test_relationship_load[basic_options0-lib_options0]",
+            "value": 9.64277547543652,
+            "unit": "iter/sec",
+            "range": "stddev: 0.0064988416563785895",
+            "extra": "mean: 103.70458200000046 msec\nrounds: 9"
+          },
+          {
+            "name": "tests/test_options.py::test_relationship_load[basic_options1-lib_options1]",
+            "value": 77.24534660627926,
+            "unit": "iter/sec",
+            "range": "stddev: 0.003565238333134641",
+            "extra": "mean: 12.945763647058453 msec\nrounds: 85"
+          },
+          {
+            "name": "tests/test_options.py::test_relationship_load_option[basic_options0-lib_options0]",
+            "value": 441.4327047333812,
+            "unit": "iter/sec",
+            "range": "stddev: 0.0012902650975166832",
+            "extra": "mean: 2.2653509567307326 msec\nrounds: 416"
+          },
+          {
+            "name": "tests/test_options.py::test_relationship_load_option[basic_options1-lib_options1]",
+            "value": 76.046128392399,
+            "unit": "iter/sec",
+            "range": "stddev: 0.0040290384057473485",
+            "extra": "mean: 13.149913363636173 msec\nrounds: 44"
           }
         ]
       }
