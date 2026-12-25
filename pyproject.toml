@@ -3,7 +3,7 @@ name = "sqlalchemy-sessionload"
 description = "SQLAlchemy load option that loads only from persisted session instances"
 authors = [{ name = "Jan Vollmer", email = "jan@vllmr.dev" }]
 license = { file = "LICENSE" }
-dependencies = ["sqlalchemy>=2.1.8"]
+dependencies = ["sqlalchemy>=2.1.10"]
 requires-python = ">=3.11"
 readme = "README.md"
 keywords = ["sqlalchemy", "session", "loader"]
@@ -62,7 +62,7 @@ dev = [
   "pyaphid>=0.3.1",
   "faker>=40.83.0",
   "pytest-benchmark>=5.3.1",
-  "nox>=2026.10.20",
+  "nox>=2026.12.24",
   "types-sqlalchemy-utils>=1.1.0",
-  "prek>=0.6.1",
+  "prek>=0.6.2",
 ]
